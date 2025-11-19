@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane prefHeight="850.0" prefWidth="1015.0"
+            style="-fx-background-color: #FFF3E0;"
+            xmlns="http://javafx.com/javafx/25"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="co.edu.uniquindio.parcial3.Controller.DashboardController">
+
+    <children>
+
+        <AnchorPane prefHeight="850.0" prefWidth="115.0"
+                    style="-fx-background-color: #F57C00; -fx-border-color: #E65100; -fx-border-width: 0 1 0 0;">
+            <children>
+
+                <Button fx:id="btnPaciente" layoutX="12.0" layoutY="40.0"
+                        text="Paciente"
+                        onAction="#irAPacientes"
+                        style="-fx-background-color: #FFF3E0; -fx-text-fill: #E65100;
+                               -fx-font-size: 14px; -fx-font-weight: bold; -fx-cursor: hand;"/>
+
+                <Button fx:id="btnMedicos" layoutX="11.0" layoutY="90.0"
+                        text="Medicos"
+                        onAction="#irAMedicos"
+                        style="-fx-background-color: #FFF3E0; -fx-text-fill: #E65100;
+                               -fx-font-size: 14px; -fx-font-weight: bold; -fx-cursor: hand;"/>
+
+                <Button fx:id="btnCita" layoutX="11.0" layoutY="142.0"
+                        text="Cita"
+                        onAction="#irACitas"
+                        style="-fx-background-color: #FFF3E0; -fx-text-fill: #E65100;
+                               -fx-font-size: 14px; -fx-font-weight: bold; -fx-cursor: hand;"/>
+
+            </children>
+        </AnchorPane>
+
+        <AnchorPane fx:id="layout" layoutX="115.0"
+                    prefHeight="850.0" prefWidth="901.0"
+                    style="-fx-background-color: white; -fx-border-color: #FFB74D;"/>
+
+    </children>
+</AnchorPane>

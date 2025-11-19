@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane prefHeight="850.0" prefWidth="901.0"
+            style="-fx-background-color: #FFF3E0;"
+            xmlns="http://javafx.com/javafx/25"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="co.edu.uniquindio.parcial3.Controller.CitasController">
+
+    <children>
+
+        <Label layoutX="40.0" layoutY="31.0" text="Paciente"
+               style="-fx-font-size: 14px; -fx-text-fill: #BF360C;" />
+
+        <Label layoutX="42.0" layoutY="76.0" text="Médico"
+               style="-fx-font-size: 14px; -fx-text-fill: #BF360C;" />
+
+        <Label layoutX="48.0" layoutY="121.0" text="Fecha"
+               style="-fx-font-size: 14px; -fx-text-fill: #BF360C;" />
+
+        <Label layoutX="46.0" layoutY="169.0" text="Precio"
+               style="-fx-font-size: 14px; -fx-text-fill: #BF360C;" />
+
+        <ComboBox fx:id="comboBoxPaciente" layoutX="109.0" layoutY="27.0"
+                  prefWidth="150.0" promptText="Seleccione el paciente"
+                  style="-fx-background-color: #FFE0B2; -fx-border-color: #FFB74D;" />
+
+        <ComboBox fx:id="comboBoxMedico" layoutX="109.0" layoutY="72.0"
+                  prefWidth="150.0" promptText="Seleccione el médico"
+                  style="-fx-background-color: #FFE0B2; -fx-border-color: #FFB74D;" />
+
+        <TextField fx:id="txtFecha" layoutX="110.0" layoutY="117.0"
+                   style="-fx-background-color: #FFF8E1; -fx-border-color: #FFCC80;" />
+
+        <TextField fx:id="txtPrecio" layoutX="111.0" layoutY="165.0"
+                   promptText="Ingrese el precio:"
+                   style="-fx-background-color: #FFF8E1; -fx-border-color: #FFCC80;" />
+
+        <TableView fx:id="tableCitas"
+                   layoutX="35.0" layoutY="342.0"
+                   prefHeight="476.0" prefWidth="828.0"
+                   style="-fx-background-color: #FFE0B2; -fx-border-color: #FB8C00;">
+
+            <columns>
+                <TableColumn fx:id="colPaciente" text="Paciente" />
+                <TableColumn fx:id="colMedico" text="Médico" />
+                <TableColumn fx:id="colFecha" text="Fecha" />
+                <TableColumn fx:id="colPrecio" text="Precio" />
+            </columns>
+
+        </TableView>
+
+        <Button fx:id="btnGuardar" layoutX="417.0" layoutY="27.0"
+                mnemonicParsing="false"
+                text="Guardar"
+                onAction="#guardar"
+                style="-fx-background-color: #FB8C00; -fx-text-fill: white;
+                     -fx-font-weight: bold; -fx-background-radius: 5;" />
+
+        <Button fx:id="btnEliminar" layoutX="539.0" layoutY="27.0"
+                mnemonicParsing="false"
+                text="Eliminar"
+                onAction="#eliminar"
+                style="-fx-background-color: #E64A19; -fx-text-fill: white;
+                     -fx-font-weight: bold; -fx-background-radius: 5;" />
+
+    </children>
+
+</AnchorPane>

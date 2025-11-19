@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane prefHeight="850.0" prefWidth="901.0"
+            style="-fx-background-color: #FFF3E0;"
+            xmlns="http://javafx.com/javafx/25"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="co.edu.uniquindio.parcial3.Controller.PacientesController">
+
+    <children>
+
+        <Label layoutX="32.0" layoutY="30.0" text="Nombre completo"
+               style="-fx-text-fill: #BF360C;"/>
+        <TextField fx:id="txtNombre" layoutX="142.0" layoutY="26.0"
+                   prefHeight="26.0" prefWidth="166.0"
+                   promptText="Ingrese el nombre completo:"
+                   style="-fx-background-color: #FFF8E1; -fx-border-color: #FFCC80;"/>
+
+        <Label layoutX="53.0" layoutY="80.0" text="Telefono"
+               style="-fx-text-fill: #BF360C;"/>
+        <TextField fx:id="txtTelefono" layoutX="142.0" layoutY="76.0"
+                   promptText="Ingrese el telefono"
+                   style="-fx-background-color: #FFF8E1; -fx-border-color: #FFCC80;"/>
+
+        <Label layoutX="35.0" layoutY="129.0" text="Documento"
+               style="-fx-text-fill: #BF360C;"/>
+        <TextField fx:id="txtDocumento" layoutX="143.0" layoutY="125.0"
+                   promptText="Ingrese el documento:"
+                   style="-fx-background-color: #FFF8E1; -fx-border-color: #FFCC80;"/>
+
+        <Label layoutX="53.0" layoutY="178.0" text="Correo"
+               style="-fx-text-fill: #BF360C;"/>
+        <TextField fx:id="txtCorreo" layoutX="142.0" layoutY="174.0"
+                   promptText="Ingrese el correo"
+                   style="-fx-background-color: #FFF8E1; -fx-border-color: #FFCC80;"/>
+
+        <TableView fx:id="tablePacientes" layoutX="42.0" layoutY="282.0"
+                   prefHeight="534.0" prefWidth="824.0"
+                   style="-fx-background-color: #FFE0B2; -fx-border-color: #FB8C00;">
+            <columns>
+                <TableColumn fx:id="colNombre" text="Nombre"/>
+                <TableColumn fx:id="colTelefono" text="Telefono"/>
+                <TableColumn fx:id="colDocumento" text="Documento"/>
+                <TableColumn fx:id="colCorreo" text="Correo"/>
+            </columns>
+        </TableView>
+
+        <Button fx:id="btnGuardar" layoutX="415.0" layoutY="35.0"
+                text="Guardar"
+                style="-fx-background-color: #FB8C00; -fx-text-fill: white; -fx-font-weight: bold;"/>
+
+        <Button fx:id="btnEliminar" layoutX="547.0" layoutY="35.0"
+                text="Eliminar"
+                style="-fx-background-color: #E64A19; -fx-text-fill: white; -fx-font-weight: bold;"/>
+
+    </children>
+
+</AnchorPane>
